@@ -1,11 +1,25 @@
 {
-  "updated": "2026-11-29 09:56:12",
+  "updated": "2026-11-30 11:11:32",
   "total": 84,
   "sources": [
     "kjs.mof.gov.cn",
     "www.casc.org.cn"
   ],
   "results": [
+    {
+      "title": "关于征求《企业可持续披露准则第2号——生物多样性（试行）（征求意见稿）》意见的函",
+      "url": "https://kjs.mof.gov.cn/gongzuotongzhi/202611/t20261130_4005605.htm",
+      "date": "2026-11-30",
+      "source": "kjs.mof.gov.cn",
+      "column": "工作通知"
+    },
+    {
+      "title": "以标准之治 赋能行业高质量发展迈上新台阶——新注册会计师法系列解读之九",
+      "url": "https://kjs.mof.gov.cn/zhengcejiedu/202611/t20261130_4005632.htm",
+      "date": "2026-11-30",
+      "source": "kjs.mof.gov.cn",
+      "column": "政策解读"
+    },
     {
       "title": "加强企业会计准则制度建设实施 提升企业会计信息质量——《会计改革与发展“十五五”规划...",
       "url": "https://kjs.mof.gov.cn/zhengcejiedu/202611/t20261126_4005500.htm",
@@ -147,23 +161,9 @@
       "column": "工作通知"
     },
     {
-      "title": "从事证券服务业务会计师事务所注销备案名单",
-      "url": "https://kjs.mof.gov.cn/gongzuotongzhi/202609/t20260904_3996714.htm",
-      "date": "2026-09-04",
-      "source": "kjs.mof.gov.cn",
-      "column": "工作通知"
-    },
-    {
       "title": "坚守诚信底线 提升注册会计师行业审计质量——新注册会计师法系列解读之三",
       "url": "https://kjs.mof.gov.cn/zhengcejiedu/202609/t20260904_3996669.htm",
       "date": "2026-09-04",
-      "source": "kjs.mof.gov.cn",
-      "column": "政策解读"
-    },
-    {
-      "title": "坚持党对注册会计师行业的全面领导 以高质量党建引领行业高质量发展——新注册会计师法系...",
-      "url": "https://kjs.mof.gov.cn/zhengcejiedu/202608/t20260828_3996312.htm",
-      "date": "2026-08-28",
       "source": "kjs.mof.gov.cn",
       "column": "政策解读"
     },
@@ -309,10 +309,10 @@
     },
     {
       "title": "财政部会计司有关负责人就试点先行类行业会计核算手册组织起草工作答记者问",
-      "url": "https://www.casc.org.cn/2025/1230/278862.shtml",
+      "url": "https://www.casc.org.cn/2025/1230/278863.shtml",
       "date": "2025-12-30",
       "source": "www.casc.org.cn",
-      "column": "工作通知"
+      "column": "准则解读"
     },
     {
       "title": "关于印发《企业可持续披露准则第1号——气候（试行）》的通知",
