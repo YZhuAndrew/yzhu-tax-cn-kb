@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02 23:57:13",
+  "updated": "2026-12-04 02:54:19",
   "searches": {
     "tax_增值税": {
       "keyword": "增值税",
@@ -839,7 +839,7 @@
       "keyword": "消费税",
       "type": "消费税",
       "scope": "title",
-      "total": 90,
+      "total": 91,
       "results": [
         {
           "id": "2c909fdd678bf17901678bf7670606ef",
@@ -3564,7 +3564,7 @@
       "keyword": "研发费用 加计扣除",
       "type": "研发费用加计扣除",
       "scope": "fulltext",
-      "total": 510,
+      "total": 511,
       "results": [
         {
           "id": "ff808081729d1efe01729d50b5c500bf",
@@ -4398,7 +4398,7 @@
       "keyword": "出口退税",
       "type": "出口退税",
       "scope": "fulltext",
-      "total": 51,
+      "total": 52,
       "results": [
         {
           "id": "f99c412df98b4ea396d6709c78703111",
@@ -4635,6 +4635,15 @@
           "category": "地方法规"
         },
         {
+          "id": "ff808181a1cf04ce01a21c366b2a44a6",
+          "title": "江西省民营经济促进条例",
+          "publish_date": "2026-09-23",
+          "effective_date": "2026-11-01",
+          "status_code": 3,
+          "issuing_authority": "江西省人民代表大会常务委员会",
+          "category": "地方法规"
+        },
+        {
           "id": "ff80818191d62db001920ac73a9f2496",
           "title": "江西省促进科技成果转化条例",
           "publish_date": "2020-11-25",
@@ -4660,15 +4669,6 @@
           "status_code": 3,
           "issuing_authority": "河南省人民代表大会常务委员会",
           "category": "地方法规"
-        },
-        {
-          "id": "ff808181844230ec0185528515564f2a",
-          "title": "中国（湖北）自由贸易试验区条例",
-          "publish_date": "2022-11-25",
-          "effective_date": "2022-11-25",
-          "status_code": 3,
-          "issuing_authority": "湖北省人民代表大会常务委员会",
-          "category": "地方法规"
         }
       ]
     },
@@ -4676,7 +4676,7 @@
       "keyword": "个人 专项附加扣除",
       "type": "专项附加扣除",
       "scope": "fulltext",
-      "total": 7358,
+      "total": 7362,
       "results": [
         {
           "id": "ff808181927b083b0195881cfb1458aa",
@@ -4954,7 +4954,7 @@
       "keyword": "金税四期 风险指标",
       "type": "金税四期风险",
       "scope": "fulltext",
-      "total": 1231,
+      "total": 1234,
       "results": [
         {
           "id": "ff808081729d1efe01729d50b5c500bf",
