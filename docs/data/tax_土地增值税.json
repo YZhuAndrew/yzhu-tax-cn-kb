@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06 09:58:00",
+  "updated": "2026-12-07 11:03:32",
   "keyword": "土地增值税",
   "type": "土地增值税",
   "scope": "title",
@@ -49,6 +49,15 @@
       "status_code": 3,
       "issuing_authority": "全国人民代表大会常务委员会",
       "category": "法律"
+    },
+    {
+      "id": "ff808181a22bc96801a23adec09236d0",
+      "title": "土地复垦条例",
+      "publish_date": "2026-10-29",
+      "effective_date": "2026-10-29",
+      "status_code": 3,
+      "issuing_authority": "国务院",
+      "category": "行政法规"
     },
     {
       "id": "ff8081819b697220019bc0aa9f146bf4",
@@ -109,15 +118,6 @@
       "title": "土地调查条例",
       "publish_date": "2018-03-19",
       "effective_date": "2018-03-19",
-      "status_code": 3,
-      "issuing_authority": "国务院",
-      "category": "行政法规"
-    },
-    {
-      "id": "ff8080816f3cbb3c016f40fb7e520f9f",
-      "title": "土地复垦条例",
-      "publish_date": "2011-03-05",
-      "effective_date": null,
       "status_code": 3,
       "issuing_authority": "国务院",
       "category": "行政法规"
