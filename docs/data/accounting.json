@@ -1,11 +1,18 @@
 {
-  "updated": "2026-12-13 15:39:01",
-  "total": 84,
+  "updated": "2026-12-14 16:57:30",
+  "total": 85,
   "sources": [
     "kjs.mof.gov.cn",
     "www.casc.org.cn"
   ],
   "results": [
+    {
+      "title": "关于2027年度全国会计专业技术资格考试考务日程安排及有关事项的通知",
+      "url": "https://kjs.mof.gov.cn/gongzuotongzhi/202612/t20261214_4006444.htm",
+      "date": "2026-12-14",
+      "source": "kjs.mof.gov.cn",
+      "column": "工作通知"
+    },
     {
       "title": "锻造高素质人才队伍 夯实注册会计师行业高质量发展根基——新注册会计师法系列解读之十",
       "url": "https://kjs.mof.gov.cn/zhengcejiedu/202612/t20261210_4006252.htm",
@@ -162,9 +169,9 @@
     },
     {
       "title": "关于征求《企业会计准则解释第21号（征求意见稿）》意见的函",
-      "url": "https://kjs.mof.gov.cn/gongzuotongzhi/202609/t20260915_3997440.htm",
+      "url": "https://www.casc.org.cn/2026/0915/285888.shtml",
       "date": "2026-09-15",
-      "source": "kjs.mof.gov.cn",
+      "source": "www.casc.org.cn",
       "column": "工作通知"
     },
     {
