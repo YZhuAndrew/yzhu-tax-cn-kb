@@ -1,11 +1,18 @@
 {
-  "updated": "2026-12-18 07:50:22",
-  "total": 86,
+  "updated": "2026-12-19 07:32:04",
+  "total": 87,
   "sources": [
     "kjs.mof.gov.cn",
     "www.casc.org.cn"
   ],
   "results": [
+    {
+      "title": "从事证券服务业务会计师事务所注销备案名单",
+      "url": "https://kjs.mof.gov.cn/gongzuotongzhi/202612/t20261218_4006923.htm",
+      "date": "2026-12-18",
+      "source": "kjs.mof.gov.cn",
+      "column": "工作通知"
+    },
     {
       "title": "强化内部控制建设  提升单位治理效能 更加科学有效地把权力关进制度笼子——《会计改革与...",
       "url": "https://kjs.mof.gov.cn/zhengcejiedu/202612/t20261217_4006807.htm",
@@ -169,9 +176,9 @@
     },
     {
       "title": "关于征求《企业会计准则解释第22号（征求意见稿）》意见的函",
-      "url": "https://kjs.mof.gov.cn/gongzuotongzhi/202609/t20260915_3997441.htm",
+      "url": "https://www.casc.org.cn/2026/0915/285890.shtml",
       "date": "2026-09-15",
-      "source": "kjs.mof.gov.cn",
+      "source": "www.casc.org.cn",
       "column": "工作通知"
     },
     {
