@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20 07:40:24",
+  "updated": "2026-12-21 08:29:37",
   "searches": {
     "tax_增值税": {
       "keyword": "增值税",
@@ -283,7 +283,7 @@
       "keyword": "企业所得税",
       "type": "企业所得税",
       "scope": "title",
-      "total": 294,
+      "total": 293,
       "results": [
         {
           "id": "2c909fdd678bf17901678bf63dce034d",
@@ -1236,21 +1236,21 @@
           "category": "地方法规"
         },
         {
-          "id": "4028abcc61277793016127fa61f03b2a",
-          "title": "鞍山市城市房产管理条例",
-          "publish_date": null,
-          "effective_date": null,
-          "status_code": 3,
-          "issuing_authority": "鞍山市人民代表大会常务委员会",
-          "category": "地方法规"
-        },
-        {
           "id": "4028abcc612777930161285b56ea1aac",
           "title": "本溪市城市房产管理条例",
           "publish_date": null,
           "effective_date": null,
           "status_code": 3,
           "issuing_authority": "本溪市人民代表大会常务委员会",
+          "category": "地方法规"
+        },
+        {
+          "id": "4028abcc61277793016127fa61f03b2a",
+          "title": "鞍山市城市房产管理条例",
+          "publish_date": null,
+          "effective_date": null,
+          "status_code": 3,
+          "issuing_authority": "鞍山市人民代表大会常务委员会",
           "category": "地方法规"
         },
         {
@@ -4676,7 +4676,7 @@
       "keyword": "个人 专项附加扣除",
       "type": "专项附加扣除",
       "scope": "fulltext",
-      "total": 7356,
+      "total": 7357,
       "results": [
         {
           "id": "ff808181927b083b0195881cfb1458aa",

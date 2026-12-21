@@ -1,17 +1,31 @@
 {
-  "updated": "2026-12-20 07:41:32",
-  "total": 77,
+  "updated": "2026-12-21 08:30:26",
+  "total": 87,
   "sources": [
     "kjs.mof.gov.cn",
     "www.casc.org.cn"
   ],
   "results": [
     {
+      "title": "2026年度财政部数智化背景下会计相关典型案例征集和遴选结果公布",
+      "url": "https://kjs.mof.gov.cn/gongzuotongzhi/202612/t20261218_4006929.htm",
+      "date": "2026-12-18",
+      "source": "kjs.mof.gov.cn",
+      "column": "工作通知"
+    },
+    {
       "title": "从事证券服务业务会计师事务所注销备案名单",
       "url": "https://kjs.mof.gov.cn/gongzuotongzhi/202612/t20261218_4006923.htm",
       "date": "2026-12-18",
       "source": "kjs.mof.gov.cn",
       "column": "工作通知"
+    },
+    {
+      "title": "强化内部控制建设  提升单位治理效能 更加科学有效地把权力关进制度笼子——《会计改革与...",
+      "url": "https://kjs.mof.gov.cn/zhengcejiedu/202612/t20261217_4006807.htm",
+      "date": "2026-12-17",
+      "source": "kjs.mof.gov.cn",
+      "column": "政策解读"
     },
     {
       "title": "关于印发《政府会计准则制度解释第8号》的通知",
@@ -28,11 +42,60 @@
       "column": "工作通知"
     },
     {
+      "title": "锻造高素质人才队伍 夯实注册会计师行业高质量发展根基——新注册会计师法系列解读之十",
+      "url": "https://kjs.mof.gov.cn/zhengcejiedu/202612/t20261210_4006252.htm",
+      "date": "2026-12-10",
+      "source": "kjs.mof.gov.cn",
+      "column": "政策解读"
+    },
+    {
+      "title": "稳步推进国家统一的可持续披露准则体系建设 助力经济社会发展全面绿色转型  ——《会计改...",
+      "url": "https://kjs.mof.gov.cn/zhengcejiedu/202612/t20261210_4006280.htm",
+      "date": "2026-12-10",
+      "source": "kjs.mof.gov.cn",
+      "column": "政策解读"
+    },
+    {
+      "title": "健全政府及非营利组织会计准则制度  服务财政科学管理和高质量发展 ——《会计改革与发展...",
+      "url": "https://kjs.mof.gov.cn/zhengcejiedu/202612/t20261203_4005825.htm",
+      "date": "2026-12-03",
+      "source": "kjs.mof.gov.cn",
+      "column": "政策解读"
+    },
+    {
       "title": "关于征求《企业可持续披露准则第2号——生物多样性（试行）（征求意见稿）》意见的函",
       "url": "https://kjs.mof.gov.cn/gongzuotongzhi/202611/t20261130_4005605.htm",
       "date": "2026-11-30",
       "source": "kjs.mof.gov.cn",
       "column": "工作通知"
+    },
+    {
+      "title": "以标准之治 赋能行业高质量发展迈上新台阶——新注册会计师法系列解读之九",
+      "url": "https://kjs.mof.gov.cn/zhengcejiedu/202611/t20261130_4005632.htm",
+      "date": "2026-11-30",
+      "source": "kjs.mof.gov.cn",
+      "column": "政策解读"
+    },
+    {
+      "title": "加强企业会计准则制度建设实施 提升企业会计信息质量——《会计改革与发展“十五五”规划...",
+      "url": "https://kjs.mof.gov.cn/zhengcejiedu/202611/t20261126_4005500.htm",
+      "date": "2026-11-26",
+      "source": "kjs.mof.gov.cn",
+      "column": "政策解读"
+    },
+    {
+      "title": "优化执业环境 夯实注册会计师行业发展根基——新注册会计师法系列解读之八",
+      "url": "https://kjs.mof.gov.cn/zhengcejiedu/202611/t20261118_4004909.htm",
+      "date": "2026-11-18",
+      "source": "kjs.mof.gov.cn",
+      "column": "政策解读"
+    },
+    {
+      "title": "建设中国特色、国际领先的会计体系 服务经济社会高质量发展——《会计改革与发展“十五五...",
+      "url": "https://kjs.mof.gov.cn/zhengcejiedu/202611/t20261118_4004927.htm",
+      "date": "2026-11-18",
+      "source": "kjs.mof.gov.cn",
+      "column": "政策解读"
     },
     {
       "title": "关于就国际可持续准则理事会发布的《国际财务报告准则可持续披露实务公告第1号——自然相...",
@@ -54,6 +117,20 @@
       "date": "2026-11-05",
       "source": "kjs.mof.gov.cn",
       "column": "政策发布"
+    },
+    {
+      "title": "完善监督制度 提升监督效能——新注册会计师法系列解读之六",
+      "url": "https://kjs.mof.gov.cn/zhengcejiedu/202610/t20261028_4003673.htm",
+      "date": "2026-10-28",
+      "source": "kjs.mof.gov.cn",
+      "column": "政策解读"
+    },
+    {
+      "title": "数智赋能信息化监管 提升注册会计师行业监管效率和水平——新注册会计师法系列解读之七",
+      "url": "https://kjs.mof.gov.cn/zhengcejiedu/202610/t20261027_4003620.htm",
+      "date": "2026-10-27",
+      "source": "kjs.mof.gov.cn",
+      "column": "政策解读"
     },
     {
       "title": "关于就国际会计准则理事会发布的金融工具准则实施后审议意见征询稿公开征求意见的函",
@@ -94,13 +171,6 @@
       "title": "关于征求《财政部关于加快推进会计数智化工作的指导意见（征求意见稿）》意见的函",
       "url": "https://kjs.mof.gov.cn/gongzuotongzhi/202609/t20260921_3997874.htm",
       "date": "2026-09-21",
-      "source": "kjs.mof.gov.cn",
-      "column": "工作通知"
-    },
-    {
-      "title": "2025年度会计师事务所从事证券服务业务有关信息",
-      "url": "https://kjs.mof.gov.cn/gongzuotongzhi/202609/t20260920_3997803.htm",
-      "date": "2026-09-20",
       "source": "kjs.mof.gov.cn",
       "column": "工作通知"
     },
