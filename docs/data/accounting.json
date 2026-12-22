@@ -1,11 +1,18 @@
 {
-  "updated": "2026-12-21 08:30:26",
+  "updated": "2026-12-22 08:33:31",
   "total": 87,
   "sources": [
     "kjs.mof.gov.cn",
     "www.casc.org.cn"
   ],
   "results": [
+    {
+      "title": "关于加快推进会计数智化工作的指导意见",
+      "url": "https://kjs.mof.gov.cn/zhengcefabu/202612/t20261222_4007096.htm",
+      "date": "2026-12-22",
+      "source": "kjs.mof.gov.cn",
+      "column": "政策发布"
+    },
     {
       "title": "2026年度财政部数智化背景下会计相关典型案例征集和遴选结果公布",
       "url": "https://kjs.mof.gov.cn/gongzuotongzhi/202612/t20261218_4006929.htm",
@@ -311,13 +318,6 @@
       "title": "关于印发《可持续信息鉴证业务准则 第6101号——基本准则（试行）》的通知",
       "url": "https://kjs.mof.gov.cn/zhengcefabu/202601/t20260127_3982643.htm",
       "date": "2026-01-27",
-      "source": "kjs.mof.gov.cn",
-      "column": "政策发布"
-    },
-    {
-      "title": "关于印发《〈社会保险基金会计制度〉补充规定》的通知",
-      "url": "https://kjs.mof.gov.cn/zhengcefabu/202601/t20260112_3981685.htm",
-      "date": "2026-01-12",
       "source": "kjs.mof.gov.cn",
       "column": "政策发布"
     },
