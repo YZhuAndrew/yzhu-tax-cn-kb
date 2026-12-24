@@ -1,11 +1,18 @@
 {
-  "updated": "2026-12-23 08:24:58",
+  "updated": "2026-12-24 08:24:04",
   "total": 87,
   "sources": [
     "kjs.mof.gov.cn",
     "www.casc.org.cn"
   ],
   "results": [
+    {
+      "title": "关于印发《会计人才体系建设实施方案（2026—2030年）》的通知",
+      "url": "https://kjs.mof.gov.cn/zhengcefabu/202612/t20261223_4007189.htm",
+      "date": "2026-12-23",
+      "source": "kjs.mof.gov.cn",
+      "column": "政策发布"
+    },
     {
       "title": "关于加快推进会计数智化工作的指导意见",
       "url": "https://kjs.mof.gov.cn/zhengcefabu/202612/t20261222_4007096.htm",
@@ -313,13 +320,6 @@
       "date": "2026-02-06",
       "source": "www.casc.org.cn",
       "column": "企业会计准则"
-    },
-    {
-      "title": "关于印发《可持续信息鉴证业务准则 第6101号——基本准则（试行）》的通知",
-      "url": "https://kjs.mof.gov.cn/zhengcefabu/202601/t20260127_3982643.htm",
-      "date": "2026-01-27",
-      "source": "kjs.mof.gov.cn",
-      "column": "政策发布"
     },
     {
       "title": "关于征求《企业会计准则第30号——财务报表列报（修订征求意见稿）》及配套利润表格式（修订征求意见稿）意见的函",
